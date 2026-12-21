@@ -38,7 +38,7 @@
     "ember-export-application-global": "^1.0.2",
     "ember-myth": "0.1.0",
     "fs-extra": "0.16.3",
-    "glob": "^4.0.5"
+    "glob": "^15.0.9"
   },
   "ember-addon": {
     "paths": [
